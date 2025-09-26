@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1001,
+    "title": "Login Issues – Can't Access Account",
+    "description": "Customer is unable to log in despite multiple password reset attempts.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-01-05T10:30:00Z"
+  },
+  {
+    "id": 1002,
+    "title": "Payment Failed – Order Not Processed",
+    "description": "Customer's credit card was charged, but the order did not go through.",
+    "customer": "Sarah Miller",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-01-06T14:20:00Z"
+  },
+  {
+    "id": 1003,
+    "title": "Unable to Update Profile Picture",
+    "description": "The system shows an error when uploading a new profile picture.",
+    "customer": "David Smith",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-01-07T09:15:00Z"
+  },
+  {
+    "id": 1004,
+    "title": "Order Tracking Not Available",
+    "description": "Customer cannot see tracking details for recent order.",
+    "customer": "Emily Johnson",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-01-08T18:45:00Z"
+  },
+  {
+    "id": 1005,
+    "title": "Password Reset Email Not Received",
+    "description": "Customer requested a password reset but did not receive an email.",
+    "customer": "Michael Brown",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-01-09T11:00:00Z"
+  },
+  {
+    "id": 1006,
+    "title": "Website Loading Slowly",
+    "description": "Customer reports that the website is taking too long to load pages.",
+    "customer": "Sophia Williams",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-01-10T16:30:00Z"
+  },
+  {
+    "id": 1007,
+    "title": "App Crashes on Login",
+    "description": "Mobile app crashes every time the customer tries to log in.",
+    "customer": "James Taylor",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-01-11T12:25:00Z"
+  },
+  {
+    "id": 1008,
+    "title": "Refund Request Pending",
+    "description": "Customer requested a refund but has not received it yet.",
+    "customer": "Olivia Anderson",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-01-12T13:50:00Z"
+  },
+  {
+    "id": 1009,
+    "title": "Two-Factor Authentication Not Working",
+    "description": "Customer cannot complete login due to broken 2FA system.",
+    "customer": "Daniel Martinez",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-01-13T09:40:00Z"
+  },
+  {
+    "id": 1010,
+    "title": "Duplicate Charges on Invoice",
+    "description": "Customer was billed twice for the same subscription.",
+    "customer": "Isabella Garcia",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-01-14T17:05:00Z"
+  },
+  {
+    "id": 1011,
+    "title": "Search Function Not Returning Results",
+    "description": "Search query returns no results even for valid keywords.",
+    "customer": "William Clark",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-01-15T15:30:00Z"
+  },
+  {
+    "id": 1012,
+    "title": "Notification Emails Delayed",
+    "description": "Customer receives system notifications several hours late.",
+    "customer": "Ava Lee",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-01-16T08:55:00Z"
+  },
+  {
+    "id": 1013,
+    "title": "Coupon Code Not Applying",
+    "description": "Discount code entered but not applied at checkout.",
+    "customer": "Ethan Harris",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-01-17T19:10:00Z"
+  },
+  {
+    "id": 1014,
+    "title": "Shipping Address Not Updating",
+    "description": "Customer cannot save a new shipping address in profile.",
+    "customer": "Charlotte White",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-01-18T21:00:00Z"
+  },
+  {
+    "id": 1015,
+    "title": "Broken Link on Help Page",
+    "description": "Support page link is broken and leads to a 404 error.",
+    "customer": "Henry Young",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-01-19T07:15:00Z"
+  }
+]
